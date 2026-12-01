@@ -44,6 +44,8 @@ export type Project = {
   role: string;
   description: string;
   thumbnail: string;
+  thumbnailWidth?: number;
+  thumbnailHeight?: number;
   flat: string;
   preview?: string;
   accent: string;

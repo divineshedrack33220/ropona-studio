@@ -30,7 +30,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     openGraph: {
       title: `${title} — Ropona Bernard`,
       description: project.description,
-      images: [{ url: project.thumbnail, width: 1800, height: 1125, alt: title }],
+      images: [
+        {
+          url: project.thumbnail,
+          width: project.thumbnailWidth ?? 1800,
+          height: project.thumbnailHeight ?? 1125,
+          alt: title,
+        },
+      ],
       type: "article",
     },
     twitter: {
