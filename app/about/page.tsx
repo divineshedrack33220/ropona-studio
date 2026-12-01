@@ -39,7 +39,7 @@ export default function AboutPage() {
           <div className="md:sticky md:top-32">
             <div className="media-frame aspect-ig-post">
               <Image
-                src={about.portrait}
+                src={about.aboutPortrait}
                 alt={about.portraitAlt}
                 fill
                 priority

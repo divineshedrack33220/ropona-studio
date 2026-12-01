@@ -16,7 +16,7 @@ export function About() {
                 <div className="relative">
                   <div className="media-frame aspect-ig-post">
                     <Image
-                      src={about.portrait}
+                      src={about.aboutPortrait}
                       alt={about.portraitAlt}
                       fill
                       sizes="(max-width: 768px) 100vw, 40vw"
