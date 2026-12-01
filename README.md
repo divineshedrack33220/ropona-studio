@@ -35,8 +35,8 @@ Node 20+ recommended.
 
 Also included: `sitemap.xml`, `robots.txt`, JSON-LD (`Person`, `WebSite`,
 `CreativeWork`, `BreadcrumbList`), Open Graph
-and Twitter metadata, security headers, immutable caching for `/media`, and a
-404 page.
+and Twitter metadata, security headers, bounded revalidation for `/media`, and
+a 404 page.
 
 ### Key interactions
 
@@ -209,7 +209,7 @@ Next.js runtime. Set the same environment variables.
 npm run build && npm start   # behind nginx/Caddy with TLS
 ```
 
-Media is served from `/public/media` with immutable caching. For very large
+Media is served from `/public/media` with bounded revalidation caching. For very large
 video libraries, move files to a video host and update the
 `thumbnail`/`preview`/`src` fields in content — no component changes needed.
 
