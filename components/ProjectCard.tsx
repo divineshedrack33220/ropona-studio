@@ -56,7 +56,7 @@ export function ProjectCard({
     <div
       className={`project-card group relative block w-full rounded-card border border-burgundy/15 bg-champagne p-3 transition-colors duration-500 hover:border-burgundy/35 md:p-4 ${
         featured
-          ? "md:grid md:grid-cols-[minmax(0,26rem)_1fr] md:items-center md:gap-8 md:p-6"
+          ? "lg:grid lg:grid-cols-[minmax(0,26rem)_1fr] lg:items-center lg:gap-8 lg:p-6"
           : ""
       } ${className}`}
       onMouseEnter={() => setHovered(true)}
@@ -65,9 +65,9 @@ export function ProjectCard({
       onBlur={() => setHovered(false)}
     >
       <div
-        className={`relative overflow-hidden rounded-panel border border-burgundy/15 bg-champagneLight ${
+        className={`media-frame ${
           featured
-            ? "mx-auto aspect-ig-post w-full max-w-[26rem] md:max-w-none"
+            ? "mx-auto aspect-ig-post w-full max-w-[30rem] lg:max-w-none"
             : "aspect-ig-square"
         }`}
       >
@@ -120,7 +120,7 @@ export function ProjectCard({
           </span>
         </div>
 
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-end justify-between gap-2 p-3">
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 hidden items-end justify-between gap-2 p-3 lg:flex">
           {hasPreview && (
             <span className="flex translate-y-2 items-center gap-1.5 rounded-full bg-burgundy px-2.5 py-1.5 font-sans text-[0.52rem] font-semibold uppercase tracking-[0.12em] text-ivory opacity-0 transition-all duration-500 ease-cinema group-hover:translate-y-0 group-hover:opacity-100">
               <span className="flex h-5 w-5 items-center justify-center rounded-full bg-champagne text-burgundy">
@@ -157,11 +157,16 @@ export function ProjectCard({
       </div>
 
       <div
-        className={`grid grid-cols-12 items-start gap-3 px-1 pb-1 ${
-          featured ? "mt-4 md:mt-0" : "mt-4"
+        className={`relative z-30 mx-auto -mt-5 max-w-[30rem] rounded-panel border border-burgundy/15 bg-champagne px-4 pb-4 pt-5 shadow-[0_22px_45px_-32px_rgba(54,19,15,0.7)] lg:mx-0 lg:mt-4 lg:grid lg:max-w-none lg:grid-cols-12 lg:items-start lg:gap-3 lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none ${
+          featured ? "lg:mt-0" : ""
         }`}
       >
-        <div className="col-span-9">
+        <div className="lg:col-span-9">
+          <div className="mb-2 flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-[0.55rem] font-semibold uppercase tracking-[0.14em] text-cocoa lg:hidden">
+            <span>{project.year}</span>
+            <span aria-hidden="true" className="h-1 w-1 rounded-full bg-burgundy/40" />
+            <span>{clientLabel}</span>
+          </div>
           <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
             <h3
               className={`serif leading-none text-burgundy transition-colors duration-500 group-hover:text-burgundySoft ${
@@ -177,33 +182,43 @@ export function ProjectCard({
                 {project.title}
               </Link>
             </h3>
-            <span className="font-sans text-[0.55rem] font-semibold uppercase tracking-[0.14em] text-cocoa">
+            <span className="hidden font-sans text-[0.55rem] font-semibold uppercase tracking-[0.14em] text-cocoa lg:inline">
               {project.year}
             </span>
           </div>
           <p
-            className={`mt-1.5 text-[0.95rem] leading-relaxed text-cocoa ${
+            className={`mt-2 text-[0.95rem] leading-relaxed text-cocoa lg:mt-1.5 ${
               featured ? "max-w-xl" : "max-w-md"
             }`}
           >
             {project.description}
           </p>
 
-          {project.tags && (
-            <ul className="mt-3 flex flex-wrap gap-1.5">
-              {project.tags.slice(0, 3).map((tag) => (
-                <li
-                  key={tag}
-                  className="rounded-full border border-burgundy/20 bg-champagneLight/70 px-2 py-1 font-sans text-[0.5rem] font-semibold uppercase tracking-[0.09em] text-cocoa"
-                >
-                  {tag}
-                </li>
-              ))}
-            </ul>
-          )}
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-3 lg:block">
+            {project.tags && (
+              <ul className="flex flex-wrap gap-1.5">
+                {project.tags.slice(0, 3).map((tag) => (
+                  <li
+                    key={tag}
+                    className="rounded-full border border-burgundy/20 bg-champagneLight/70 px-2 py-1 font-sans text-[0.5rem] font-semibold uppercase tracking-[0.09em] text-cocoa"
+                  >
+                    {tag}
+                  </li>
+                ))}
+              </ul>
+            )}
+            <Link
+              href={`/work/${project.slug}`}
+              className="inline-flex items-center gap-2 rounded-full border border-burgundy/20 bg-champagneLight px-3 py-1.5 font-sans text-[0.55rem] font-semibold uppercase tracking-[0.12em] text-burgundy lg:hidden"
+              aria-label={`View ${project.title} case study`}
+            >
+              View project
+              <PlayGlyph className="h-2.5 w-2.5" />
+            </Link>
+          </div>
         </div>
 
-        <div className="col-span-3 flex justify-end pt-1">
+        <div className="hidden lg:col-span-3 lg:flex lg:justify-end lg:pt-1">
           <Link
             href={`/work/${project.slug}`}
             className="flex items-center gap-1.5 text-right font-sans text-[0.55rem] font-semibold uppercase tracking-[0.12em] text-cocoa transition-colors duration-500 group-hover:text-burgundy"

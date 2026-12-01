@@ -48,7 +48,7 @@ export default function AboutPage() {
               />
             </div>
 
-            <dl className="surface-light mt-5 flex flex-col gap-3 p-4 md:p-5">
+            <dl className="surface-light relative z-10 mx-1 -mt-6 flex flex-col gap-3 p-4 shadow-[0_22px_45px_-32px_rgba(54,19,15,0.7)] md:mx-0 md:mt-5 md:p-5 md:shadow-none">
               {about.credentials.map((item) => (
                 <div
                   key={item.label}

@@ -9,7 +9,7 @@ export function About() {
   return (
     <section id="about" className="section border-t border-burgundy/15">
       <div className="shell">
-        <div className="rounded-panel border border-burgundy/15 bg-champagne p-5 md:p-8 lg:p-9">
+        <div className="rounded-panel border border-burgundy/15 bg-champagne p-3 md:p-8 lg:p-9">
           <div className="grid gap-7 md:grid-cols-12 md:gap-6">
             <div className="md:col-span-5">
               <Reveal>
@@ -22,7 +22,7 @@ export function About() {
                       sizes="(max-width: 768px) 100vw, 40vw"
                       className="object-cover"
                     />
-                    <div className="absolute inset-x-3 bottom-3 flex items-center justify-between gap-3 rounded-card bg-espresso/85 px-3 py-2 text-ivory md:inset-x-4 md:bottom-4">
+                    <div className="absolute inset-x-3 bottom-3 hidden items-center justify-between gap-3 rounded-card bg-espresso/85 px-3 py-2 text-ivory md:inset-x-4 md:bottom-4 md:flex">
                       <p className="font-sans text-[0.52rem] font-semibold uppercase tracking-[0.16em]">
                         Ropona Bernard
                       </p>
@@ -38,8 +38,11 @@ export function About() {
                 </div>
               </Reveal>
 
-              <Reveal delay={120} className="mt-5">
-                <dl className="surface-light flex flex-col gap-3 p-4 md:p-5">
+              <Reveal
+                delay={120}
+                className="relative z-10 mx-2 -mt-6 md:mx-0 md:mt-5"
+              >
+                <dl className="surface-light flex flex-col gap-3 p-4 shadow-[0_22px_45px_-32px_rgba(54,19,15,0.7)] md:p-5 md:shadow-none">
                   {about.credentials.map((item) => (
                     <div
                       key={item.label}

@@ -27,7 +27,7 @@ export function ReelBand() {
             </div>
           </div>
 
-          <div className="flex flex-col p-1 md:col-span-8 md:p-3">
+          <div className="relative z-10 -mt-16 rounded-panel border border-champagne/20 bg-espresso/95 p-5 shadow-[0_24px_48px_-28px_rgba(0,0,0,0.85)] backdrop-blur-sm md:col-span-8 md:mt-0 md:rounded-none md:border-0 md:bg-transparent md:p-3 md:shadow-none">
             <div className="flex items-center justify-between gap-4 border-b border-champagne/20 pb-4">
               <span className="font-sans text-[0.55rem] font-semibold uppercase tracking-[0.18em] text-champagne">
                 {site.showreel.title}

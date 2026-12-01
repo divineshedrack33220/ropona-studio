@@ -120,7 +120,7 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="relative mx-auto w-full max-w-[26rem] self-start lg:col-span-5 lg:max-w-none">
+          <div className="relative z-10 mx-auto -mt-4 w-full max-w-[26rem] self-start lg:col-span-5 lg:mt-0 lg:max-w-none">
             <div className="media-frame aspect-ig-post w-full">
               <Image
                 src={about.portrait}

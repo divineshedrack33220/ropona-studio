@@ -92,6 +92,7 @@
   img,
   video {
     user-select: none;
+    border-radius: 1.75rem;
   }
 }
 
@@ -150,16 +151,16 @@
     letter-spacing: -0.02em;
   }
 
-  /* Reusable editorial surfaces. Radii are deliberately distinct: cards 16px,
-     image frames 24px, feature panels 32px. */
+  /* Reusable editorial surfaces. Radii are deliberately distinct: cards 20px,
+     image frames 28px, feature panels 32px. */
   .surface-card {
-    border-radius: 1rem;
+    border-radius: 1.25rem;
     border: 1px solid rgb(var(--burgundy) / 0.16);
     background-color: rgb(var(--champagne));
   }
 
   .surface-light {
-    border-radius: 1rem;
+    border-radius: 1.25rem;
     border: 1px solid rgb(var(--cocoa) / 0.18);
     background-color: rgb(var(--champagne-light));
   }
@@ -171,10 +172,12 @@
   }
 
   .media-frame {
+    position: relative;
     overflow: hidden;
-    border-radius: 1.5rem;
+    border-radius: 1.75rem;
     border: 1px solid rgb(var(--burgundy) / 0.2);
     background-color: rgb(var(--champagne-light));
+    box-shadow: 0 22px 46px -34px rgb(var(--espresso) / 0.55);
   }
 
   .btn {
