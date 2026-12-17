@@ -68,10 +68,14 @@ export function ProjectCard({
       <div
         className={`media-frame ${
           featured
-            ? "mx-auto aspect-ig-post w-full max-w-[30rem] lg:max-w-none"
+            ? project.mediaAspect === "landscape"
+              ? "aspect-video w-full"
+              : "mx-auto aspect-ig-post w-full max-w-[30rem] lg:max-w-none"
             : project.mediaAspect === "reel"
               ? "aspect-ig-post"
-              : "aspect-ig-square"
+              : project.mediaAspect === "landscape"
+                ? "aspect-video"
+                : "aspect-ig-square"
         }`}
       >
         <Image

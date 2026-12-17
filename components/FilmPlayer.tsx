@@ -10,13 +10,19 @@ type FilmPlayerProps = {
   title: string;
   caption?: string;
   note?: string;
-  aspect?: "square" | "portrait" | "reel";
+  aspect?: "square" | "portrait" | "reel" | "landscape";
 };
 
 export function FilmPlayer({ src, poster, title, caption, note, aspect = "square" }: FilmPlayerProps) {
   const [playing, setPlaying] = useState(false);
   const aspectClass =
-    aspect === "reel" ? "aspect-ig-reel max-w-[24rem] md:max-w-[26rem]" : aspect === "portrait" ? "aspect-ig-post max-w-2xl" : "aspect-ig-square max-w-2xl";
+    aspect === "reel"
+      ? "aspect-ig-reel max-w-[24rem] md:max-w-[26rem]"
+      : aspect === "portrait"
+        ? "aspect-ig-post max-w-2xl"
+        : aspect === "landscape"
+          ? "aspect-video max-w-4xl"
+          : "aspect-ig-square max-w-2xl";
 
   return (
     <figure>

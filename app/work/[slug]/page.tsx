@@ -158,7 +158,9 @@ export default async function ProjectPage({ params }: PageProps) {
               <div className={`media-frame relative mx-auto w-full ${
                 project.mediaAspect === "reel"
                   ? "aspect-ig-reel max-w-[24rem] md:max-w-[28rem]"
-                  : "aspect-ig-square max-w-3xl"
+                  : project.mediaAspect === "landscape"
+                    ? "aspect-video max-w-5xl"
+                    : "aspect-ig-square max-w-3xl"
               }`}>
                 <Image
                   src={project.thumbnail}
@@ -173,7 +175,7 @@ export default async function ProjectPage({ params }: PageProps) {
                 </span>
               </div>
               <figcaption className={`mt-3 flex flex-wrap items-center justify-between gap-3 font-sans text-[0.52rem] font-semibold uppercase tracking-[0.12em] text-espresso ${
-                project.mediaAspect === "reel" ? "mx-auto max-w-[28rem]" : ""
+                project.mediaAspect === "reel" ? "mx-auto max-w-[28rem]" : project.mediaAspect === "landscape" ? "mx-auto max-w-5xl" : ""
               }`}>
                 <span>{project.role}</span>
                 <span>{project.location}</span>
@@ -241,7 +243,7 @@ export default async function ProjectPage({ params }: PageProps) {
                   src={project.preview}
                   poster={project.thumbnail}
                   title={project.title}
-                  aspect={project.mediaAspect === "reel" ? "reel" : "square"}
+                  aspect={project.mediaAspect === "reel" ? "reel" : project.mediaAspect === "landscape" ? "landscape" : "square"}
                   caption={`${project.title} / ${clientLabel} / ${project.year} / Production & edit by Ropona Bernard`}
                   note="Approved work sample"
                 />

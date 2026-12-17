@@ -4,7 +4,11 @@
     "title": "Targeted relief, clearly shown",
     "client": "Orca Studio",
     "category": "Commercial",
-    "tags": ["Product commercial", "Wellness", "Commercial"],
+    "tags": [
+      "Product commercial",
+      "Wellness",
+      "Commercial"
+    ],
     "year": "2026",
     "location": "Remote",
     "role": "Video production & editing",
@@ -19,27 +23,59 @@
     "challenge": "The product needed to feel useful and tangible in a short format. The film had to communicate physical relief quickly while keeping the brand presentation clean and premium.",
     "approach": "The edit focuses on the product in use, pairing close visual detail with a calm, direct pacing so the benefit is understood without extra explanation.",
     "pillars": [
-      { "title": "Product focus", "body": "The product and its use stay central, making the benefit easy to read." },
-      { "title": "Calm pacing", "body": "The rhythm supports the relaxation message rather than distracting from it." },
-      { "title": "Clear benefit", "body": "Each shot is framed to connect the product to physical relief." }
+      {
+        "title": "Product focus",
+        "body": "The product and its use stay central, making the benefit easy to read."
+      },
+      {
+        "title": "Calm pacing",
+        "body": "The rhythm supports the relaxation message rather than distracting from it."
+      },
+      {
+        "title": "Clear benefit",
+        "body": "Each shot is framed to connect the product to physical relief."
+      }
     ],
     "process": [
-      { "step": "Brief", "body": "Defined the product benefit and the feeling the commercial needed to communicate." },
-      { "step": "Edit", "body": "Structured the footage around clear product moments and a calm visual flow." },
-      { "step": "Delivery", "body": "Finished the commercial for clean, web-ready playback." }
+      {
+        "step": "Brief",
+        "body": "Defined the product benefit and the feeling the commercial needed to communicate."
+      },
+      {
+        "step": "Edit",
+        "body": "Structured the footage around clear product moments and a calm visual flow."
+      },
+      {
+        "step": "Delivery",
+        "body": "Finished the commercial for clean, web-ready playback."
+      }
     ],
-    "beforeAfter": { "image": "/media/work-orca-product.jpg", "flat": "/media/work-orca-product.jpg", "note": "Product commercial still." },
+    "beforeAfter": {
+      "image": "/media/work-orca-product.jpg",
+      "flat": "/media/work-orca-product.jpg",
+      "note": "Product commercial still."
+    },
     "gallery": [
-      { "src": "/media/work-orca-product.jpg", "caption": "Product commercial still." }
+      {
+        "src": "/media/work-orca-product.jpg",
+        "caption": "Product commercial still."
+      }
     ],
-    "credits": ["Video production & editing: Ropona Bernard", "Client: Orca Studio"]
+    "credits": [
+      "Video production & editing: Ropona Bernard",
+      "Client: Orca Studio"
+    ]
   },
   {
     "slug": "gumpa-product-advertisement",
     "title": "A fresher alternative to sugary drinks",
     "client": "Gumpa",
     "category": "Commercial",
-    "tags": ["Product ad", "Beverage", "Commercial"],
+    "tags": [
+      "Product ad",
+      "Beverage",
+      "Commercial"
+    ],
     "year": "2026",
     "location": "Remote",
     "role": "Video production & editing",
@@ -54,27 +90,59 @@
     "challenge": "The ad needed to make the product choice feel simple and appealing in a few seconds, without losing clarity.",
     "approach": "The commercial uses direct, energetic visuals to present Gumpa as the cleaner, more refreshing option.",
     "pillars": [
-      { "title": "Simple message", "body": "The product choice is communicated quickly and clearly." },
-      { "title": "Fresh energy", "body": "Visual pacing keeps the ad light and easy to watch." },
-      { "title": "Product-first", "body": "The drink remains the hero throughout the spot." }
+      {
+        "title": "Simple message",
+        "body": "The product choice is communicated quickly and clearly."
+      },
+      {
+        "title": "Fresh energy",
+        "body": "Visual pacing keeps the ad light and easy to watch."
+      },
+      {
+        "title": "Product-first",
+        "body": "The drink remains the hero throughout the spot."
+      }
     ],
     "process": [
-      { "step": "Brief", "body": "Set the core message: a refreshing alternative to sugary drinks." },
-      { "step": "Edit", "body": "Built a short, upbeat sequence around the product." },
-      { "step": "Delivery", "body": "Prepared the ad for smooth web playback." }
+      {
+        "step": "Brief",
+        "body": "Set the core message: a refreshing alternative to sugary drinks."
+      },
+      {
+        "step": "Edit",
+        "body": "Built a short, upbeat sequence around the product."
+      },
+      {
+        "step": "Delivery",
+        "body": "Prepared the ad for smooth web playback."
+      }
     ],
-    "beforeAfter": { "image": "/media/work-gumpa.jpg", "flat": "/media/work-gumpa.jpg", "note": "Product advertisement still." },
+    "beforeAfter": {
+      "image": "/media/work-gumpa.jpg",
+      "flat": "/media/work-gumpa.jpg",
+      "note": "Product advertisement still."
+    },
     "gallery": [
-      { "src": "/media/work-gumpa.jpg", "caption": "Product advertisement still." }
+      {
+        "src": "/media/work-gumpa.jpg",
+        "caption": "Product advertisement still."
+      }
     ],
-    "credits": ["Video production & editing: Ropona Bernard", "Client: Gumpa"]
+    "credits": [
+      "Video production & editing: Ropona Bernard",
+      "Client: Gumpa"
+    ]
   },
   {
     "slug": "crea8hive-cinematic-advertisement",
     "title": "The creative pursuit",
     "client": "Crea8hive",
     "category": "Commercial",
-    "tags": ["Cinematic ad", "Brand film", "Storytelling"],
+    "tags": [
+      "Cinematic ad",
+      "Brand film",
+      "Storytelling"
+    ],
     "year": "2026",
     "location": "Remote",
     "role": "Video production & editing",
@@ -89,27 +157,59 @@
     "challenge": "The story needed to feel personal and real while still working as a brand advertisement. It had to carry emotion without losing the message.",
     "approach": "The film leans into cinematic pacing and grounded visuals, letting the creative struggle and ambition drive the narrative toward opportunity.",
     "pillars": [
-      { "title": "Human story", "body": "The narrative is anchored in a relatable creative struggle." },
-      { "title": "Cinematic tone", "body": "Visual choices give the ad weight and atmosphere." },
-      { "title": "Clear arc", "body": "The edit moves from struggle to pursuit with purpose." }
+      {
+        "title": "Human story",
+        "body": "The narrative is anchored in a relatable creative struggle."
+      },
+      {
+        "title": "Cinematic tone",
+        "body": "Visual choices give the ad weight and atmosphere."
+      },
+      {
+        "title": "Clear arc",
+        "body": "The edit moves from struggle to pursuit with purpose."
+      }
     ],
     "process": [
-      { "step": "Brief", "body": "Defined the story arc and the emotional tone for the brand message." },
-      { "step": "Edit", "body": "Shaped the footage into a cinematic, story-led sequence." },
-      { "step": "Delivery", "body": "Finished the film for web-ready viewing." }
+      {
+        "step": "Brief",
+        "body": "Defined the story arc and the emotional tone for the brand message."
+      },
+      {
+        "step": "Edit",
+        "body": "Shaped the footage into a cinematic, story-led sequence."
+      },
+      {
+        "step": "Delivery",
+        "body": "Finished the film for web-ready viewing."
+      }
     ],
-    "beforeAfter": { "image": "/media/work-crea8hive.jpg", "flat": "/media/work-crea8hive.jpg", "note": "Cinematic advertisement still." },
+    "beforeAfter": {
+      "image": "/media/work-crea8hive.jpg",
+      "flat": "/media/work-crea8hive.jpg",
+      "note": "Cinematic advertisement still."
+    },
     "gallery": [
-      { "src": "/media/work-crea8hive.jpg", "caption": "Cinematic advertisement still." }
+      {
+        "src": "/media/work-crea8hive.jpg",
+        "caption": "Cinematic advertisement still."
+      }
     ],
-    "credits": ["Video production & editing: Ropona Bernard", "Client: Crea8hive"]
+    "credits": [
+      "Video production & editing: Ropona Bernard",
+      "Client: Crea8hive"
+    ]
   },
   {
     "slug": "podcast-manipulation-tactics",
     "title": "Manipulation tactics in relationships",
     "client": "Confidential",
     "category": "Storytelling",
-    "tags": ["Podcast", "Talking head", "Social content"],
+    "tags": [
+      "Podcast",
+      "Talking head",
+      "Social content"
+    ],
     "year": "2026",
     "location": "Remote",
     "role": "Video editing",
@@ -124,19 +224,181 @@
     "challenge": "Talking-head content needs to hold attention through pacing and clarity. The edit had to keep the message direct and watchable for social viewing.",
     "approach": "The edit is structured for clarity and retention, using clean pacing to keep the speaker's points focused and easy to follow.",
     "pillars": [
-      { "title": "Clear pacing", "body": "Cuts and rhythm keep the message moving without losing meaning." },
-      { "title": "Message focus", "body": "The edit supports the speaker's key points and keeps them front and center." },
-      { "title": "Social-ready", "body": "Formatted for direct, mobile-first viewing." }
+      {
+        "title": "Clear pacing",
+        "body": "Cuts and rhythm keep the message moving without losing meaning."
+      },
+      {
+        "title": "Message focus",
+        "body": "The edit supports the speaker's key points and keeps them front and center."
+      },
+      {
+        "title": "Social-ready",
+        "body": "Formatted for direct, mobile-first viewing."
+      }
     ],
     "process": [
-      { "step": "Review", "body": "Identified the key moments and message beats in the source recording." },
-      { "step": "Edit", "body": "Tightened pacing and structured the video for clear, engaging delivery." },
-      { "step": "Delivery", "body": "Exported a web-optimized version for smooth playback." }
+      {
+        "step": "Review",
+        "body": "Identified the key moments and message beats in the source recording."
+      },
+      {
+        "step": "Edit",
+        "body": "Tightened pacing and structured the video for clear, engaging delivery."
+      },
+      {
+        "step": "Delivery",
+        "body": "Exported a web-optimized version for smooth playback."
+      }
     ],
-    "beforeAfter": { "image": "/media/work-podcast.jpg", "flat": "/media/work-podcast.jpg", "note": "Talking-head video still." },
+    "beforeAfter": {
+      "image": "/media/work-podcast.jpg",
+      "flat": "/media/work-podcast.jpg",
+      "note": "Talking-head video still."
+    },
     "gallery": [
-      { "src": "/media/work-podcast.jpg", "caption": "Talking-head video still." }
+      {
+        "src": "/media/work-podcast.jpg",
+        "caption": "Talking-head video still."
+      }
     ],
-    "credits": ["Video editing: Ropona Bernard", "Client: Anonymised"]
+    "credits": [
+      "Video editing: Ropona Bernard",
+      "Client: Anonymised"
+    ]
+  },
+  {
+    "slug": "nestwise-property-commercial",
+    "title": "A luxury stay, cinematically told",
+    "client": "NestWise Property",
+    "category": "Commercial",
+    "tags": [
+      "Property commercial",
+      "Real estate",
+      "Cinematic"
+    ],
+    "year": "2026",
+    "location": "Zimbabwe",
+    "role": "Video production & editing",
+    "description": "A cinematic showcase of a luxury short-stay property in Zimbabwe.",
+    "thumbnail": "/media/work-nestwise.jpg",
+    "flat": "/media/work-nestwise.jpg",
+    "preview": "/media/film-nestwise.mp4",
+    "accent": "#7a6a52",
+    "featured": false,
+    "mediaAspect": "landscape",
+    "overview": "A cinematic property commercial for NestWise Property, showcasing a luxury short-stay in Zimbabwe through calm, considered visuals.",
+    "challenge": "The film needed to make the property feel inviting and premium in under a minute, giving viewers a clear sense of the space without relying on excess.",
+    "approach": "The edit uses smooth pacing and composed frames to let the property speak for itself, building a quiet sense of luxury and comfort.",
+    "pillars": [
+      {
+        "title": "Sense of place",
+        "body": "Each shot is chosen to give viewers a real feel for the space and atmosphere."
+      },
+      {
+        "title": "Cinematic calm",
+        "body": "Measured pacing and clean visuals create a premium, unhurried mood."
+      },
+      {
+        "title": "Clear showcase",
+        "body": "The property’s best features are presented with clarity and intent."
+      }
+    ],
+    "process": [
+      {
+        "step": "Brief",
+        "body": "Defined the mood and the key spaces to highlight for the short-stay audience."
+      },
+      {
+        "step": "Edit",
+        "body": "Shaped the footage into a smooth, cinematic sequence that lets the property lead."
+      },
+      {
+        "step": "Delivery",
+        "body": "Finished a web-optimized commercial ready for smooth playback."
+      }
+    ],
+    "beforeAfter": {
+      "image": "/media/work-nestwise.jpg",
+      "flat": "/media/work-nestwise.jpg",
+      "note": "Property commercial still."
+    },
+    "gallery": [
+      {
+        "src": "/media/work-nestwise.jpg",
+        "caption": "Property commercial still."
+      }
+    ],
+    "credits": [
+      "Video production & editing: Ropona Bernard",
+      "Client: NestWise Property"
+    ]
+  },
+  {
+    "slug": "orca-studio-short-film",
+    "title": "A firefighter at his limit",
+    "client": "Orca Studio",
+    "category": "Storytelling",
+    "tags": [
+      "Short film",
+      "Drama",
+      "Cinematic"
+    ],
+    "year": "2026",
+    "location": "Remote",
+    "role": "Video production & editing",
+    "description": "An ageing firefighter confronts his limitations during a rescue.",
+    "thumbnail": "/media/work-orca-short.jpg",
+    "flat": "/media/work-orca-short.jpg",
+    "preview": "/media/film-orca-short.mp4",
+    "accent": "#8a4a3a",
+    "featured": false,
+    "mediaAspect": "reel",
+    "overview": "A short film for Orca Studio about an ageing firefighter who confronts his limitations in the middle of a rescue.",
+    "challenge": "The story needed to carry emotional weight in a vertical format, balancing tension and vulnerability without losing cinematic impact.",
+    "approach": "The film is paced to build pressure around the rescue while leaving room for the character’s internal struggle to land with honesty.",
+    "pillars": [
+      {
+        "title": "Human stakes",
+        "body": "The story centres on a relatable moment of vulnerability under pressure."
+      },
+      {
+        "title": "Tension and release",
+        "body": "Pacing builds urgency during the rescue and softens for the emotional turn."
+      },
+      {
+        "title": "Cinematic framing",
+        "body": "Vertical composition is used deliberately to keep the drama intimate and focused."
+      }
+    ],
+    "process": [
+      {
+        "step": "Brief",
+        "body": "Aligned on the story beat: strength meeting its limit in a critical moment."
+      },
+      {
+        "step": "Edit",
+        "body": "Structured the narrative to balance action, tension and character emotion."
+      },
+      {
+        "step": "Delivery",
+        "body": "Finished the film for web-ready playback."
+      }
+    ],
+    "beforeAfter": {
+      "image": "/media/work-orca-short.jpg",
+      "flat": "/media/work-orca-short.jpg",
+      "note": "Short film still."
+    },
+    "gallery": [
+      {
+        "src": "/media/work-orca-short.jpg",
+        "caption": "Short film still."
+      }
+    ],
+    "credits": [
+      "Video production & editing: Ropona Bernard",
+      "Client: Orca Studio"
+    ]
   }
 ]

@@ -21,11 +21,11 @@
   ],
   "showreel": {
     "title": "Showreel",
-    "duration": "00:24",
-    "poster": "/media/hero.jpg",
-    "src": "/media/showreel.mp4",
-    "tagline": "A cross-section of my creative work.",
-    "note": "Approved footage · play with sound if you like"
+    "duration": "00:43",
+    "poster": "/media/work-nestwise.jpg",
+    "src": "/media/film-nestwise.mp4",
+    "tagline": "A cinematic property commercial for NestWise Property.",
+    "note": "Real client work · play with sound if you like"
   },
   "stats": [
     { "value": "2 years", "label": "of AI video production experience" },

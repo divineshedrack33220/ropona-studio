@@ -15,19 +15,19 @@ export function ReelBand() {
     <section className="shell py-3 md:py-6">
       <Reveal className="rounded-panel border border-burgundy/20 bg-burgundy p-3 text-ivory md:p-5">
         <div className="grid gap-5 md:grid-cols-12 md:items-center md:gap-7">
-          <div className="mx-auto w-full max-w-[18rem] md:col-span-4">
-            <div className="media-frame aspect-ig-reel border-champagne/25">
+          <div className="md:col-span-5">
+            <div className="media-frame aspect-video border-champagne/25">
               <Image
                 src={site.showreel.poster}
                 alt="Frame from Ropona Bernard's showreel"
                 fill
-                sizes="(max-width: 768px) 90vw, 18rem"
+                sizes="(max-width: 768px) 100vw, 40vw"
                 className="object-cover"
               />
             </div>
           </div>
 
-          <div className="relative z-10 -mt-16 rounded-panel border border-champagne/20 bg-espresso/95 p-5 shadow-[0_24px_48px_-28px_rgba(0,0,0,0.85)] backdrop-blur-sm md:col-span-8 md:mt-0 md:rounded-none md:border-0 md:bg-transparent md:p-3 md:shadow-none">
+          <div className="relative z-10 -mt-10 rounded-panel border border-champagne/20 bg-espresso/95 p-5 shadow-[0_24px_48px_-28px_rgba(0,0,0,0.85)] backdrop-blur-sm md:col-span-7 md:mt-0 md:rounded-none md:border-0 md:bg-transparent md:p-3 md:shadow-none">
             <div className="flex items-center justify-between gap-4 border-b border-champagne/20 pb-4">
               <span className="font-sans text-[0.55rem] font-semibold uppercase tracking-[0.18em] text-champagne">
                 {site.showreel.title}
@@ -41,13 +41,13 @@ export function ReelBand() {
               {site.showreel.tagline}
             </p>
             <h2 className="serif mt-2 max-w-[18ch] text-[clamp(1.8rem,3.2vw,3rem)] leading-[1.05] text-ivory">
-              A cross-section of my{" "}
-              <em className="text-champagne">creative work.</em>
+              Real work,{" "}
+              <em className="text-champagne">crafted on film.</em>
             </h2>
             <p className="mt-4 max-w-sm text-[0.85rem] leading-relaxed text-champagne/85">
-              From cinematic AI sequences and commercial visuals to technical
-              explainers and documentary storytelling, this reel brings together
-              the range of my production practice.
+              A cinematic showcase of a luxury short-stay property in Zimbabwe,
+              produced for NestWise Property. A clear example of how I turn real
+              spaces and stories into polished, watchable video.
             </p>
 
             <button

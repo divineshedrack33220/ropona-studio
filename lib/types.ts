@@ -48,8 +48,8 @@ export type Project = {
   preview?: string;
   accent: string;
   featured: boolean;
-  /** Controls media framing. "reel" = 9:16 vertical video. Defaults to square. */
-  mediaAspect?: "square" | "portrait" | "reel";
+  /** Controls media framing. "reel" = 9:16 vertical video, "landscape" = 16:9. Defaults to square. */
+  mediaAspect?: "square" | "portrait" | "reel" | "landscape";
   overview: string;
   challenge: string;
   approach: string;
