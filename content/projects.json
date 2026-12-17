@@ -1,232 +1,142 @@
 [
   {
-    "slug": "optimaviz-signal",
-    "title": "Making industrial intelligence visible",
-    "client": "Optimaviz",
-    "category": "Explainer",
-    "tags": [
-      "Technology",
-      "B2B storytelling",
-      "Explainer"
-    ],
-    "year": "2026",
-    "location": "Remote",
-    "role": "AI video production & editing",
-    "description": "A visual communication project for an industrial technology brand, translating complex product capabilities into accessible, engaging video content for professional audiences.",
-    "thumbnail": "/media/work-optimaviz.jpg",
-    "flat": "/media/work-optimaviz-flat.jpg",
-    "preview": "/media/film-optimaviz.mp4",
-    "accent": "#c98f5a",
-    "featured": true,
-    "overview": "A visual communication project for an industrial technology brand, translating complex product capabilities into accessible, engaging video content for professional audiences.",
-    "challenge": "Industrial technology is easy to describe in a specification sheet and harder to make feel relevant. The film needed to explain product capabilities without oversimplifying them, and to hold attention in a professional audience context.",
-    "approach": "The film was developed as visual communication: a clear narrative, controlled visuals and an edit that makes technical information easier to understand. Generative production was used where it served clarity; editorial discipline kept the story coherent.",
-    "pillars": [
-      {
-        "title": "Technology",
-        "body": "Industrial product capabilities translated into an accessible visual language."
-      },
-      {
-        "title": "B2B storytelling",
-        "body": "A professional audience addressed with clarity rather than spectacle."
-      },
-      {
-        "title": "Explainer",
-        "body": "Structure, pacing and visuals built around understanding."
-      }
-    ],
-    "process": [
-      {
-        "step": "Brief & research",
-        "body": "Understand the product, the audience and the capabilities the film needed to communicate."
-      },
-      {
-        "step": "Narrative & visuals",
-        "body": "Develop the structure, visual direction and supporting references."
-      },
-      {
-        "step": "Production",
-        "body": "Create and refine the visuals that carry the explanation."
-      },
-      {
-        "step": "Edit & finish",
-        "body": "Shape pacing, captions, sound and delivery masters."
-      }
-    ],
-    "beforeAfter": {
-      "image": "/media/work-optimaviz.jpg",
-      "flat": "/media/work-optimaviz-flat.jpg",
-      "note": "The grade is restrained and professional, keeping attention on clarity rather than effect."
-    },
-    "gallery": [
-      {
-        "src": "/media/work-optimaviz-frame-1.jpg",
-        "caption": "Frame 01 — product context"
-      },
-      {
-        "src": "/media/work-optimaviz-frame-2.jpg",
-        "caption": "Frame 02 — visual explanation"
-      },
-      {
-        "src": "/media/bts.jpg",
-        "caption": "Look development & review"
-      }
-    ],
-    "credits": [
-      "AI video production & edit — Ropona Bernard",
-      "Client — Optimaviz"
-    ]
-  },
-  {
-    "slug": "taskgo-dawn-run",
-    "title": "Connecting people with everyday support",
-    "client": "TaskGo",
+    "slug": "orca-studio-product-commercial",
+    "title": "Targeted relief, clearly shown",
+    "client": "Orca Studio",
     "category": "Commercial",
-    "tags": [
-      "Brand film",
-      "Service marketing",
-      "AI-assisted video"
-    ],
-    "year": "2026",
-    "location": "Perth, Australia (remote)",
-    "role": "Brand video & promotional content",
-    "description": "Brand and promotional video content for a Perth-based cleaning and care services platform, designed to communicate its service offering and make the customer journey easier to understand.",
-    "thumbnail": "/media/work-taskgo.jpg",
-    "flat": "/media/work-taskgo-flat.jpg",
-    "preview": "/media/film-taskgo.mp4",
-    "accent": "#d98b4a",
-    "featured": true,
-    "overview": "Brand and promotional video content for a Perth-based cleaning and care services platform, designed to communicate its service offering and make the customer journey easier to understand.",
-    "challenge": "The service needed to be explained quickly and clearly, without relying on price-led messaging or unsupported claims. The films had to make the offering and the customer journey easy to follow.",
-    "approach": "The content was built around service clarity: a defined message, accessible visuals and an edit that leads the viewer from need to action. AI-assisted production supported the visual work while the editorial decisions stayed audience-led.",
-    "pillars": [
-      {
-        "title": "Brand film",
-        "body": "Promotional content built around a clear service proposition."
-      },
-      {
-        "title": "Service marketing",
-        "body": "The customer journey made easier to understand."
-      },
-      {
-        "title": "AI-assisted video",
-        "body": "Generated visuals integrated into a coherent edit."
-      }
-    ],
-    "process": [
-      {
-        "step": "Brief & research",
-        "body": "Understand the service, audience and journey being communicated."
-      },
-      {
-        "step": "Message & visuals",
-        "body": "Develop the structure, visual direction and supporting references."
-      },
-      {
-        "step": "Production",
-        "body": "Create the visual assets needed for the brand and explainer content."
-      },
-      {
-        "step": "Edit & delivery",
-        "body": "Refine pacing, captions, sound and platform-ready exports."
-      }
-    ],
-    "beforeAfter": {
-      "image": "/media/work-taskgo.jpg",
-      "flat": "/media/work-taskgo-flat.jpg",
-      "note": "The finish is clean and service-led, keeping the message easy to read."
-    },
-    "gallery": [
-      {
-        "src": "/media/work-taskgo-frame-1.jpg",
-        "caption": "Frame 01 — service context"
-      },
-      {
-        "src": "/media/work-taskgo-frame-2.jpg",
-        "caption": "Frame 02 — customer journey"
-      }
-    ],
-    "credits": [
-      "AI video production & edit — Ropona Bernard",
-      "Client — TaskGo"
-    ]
-  },
-  {
-    "slug": "confidential-documentary-channel",
-    "title": "History, reconstructed through visual storytelling",
-    "client": "Confidential",
-    "category": "Documentary",
-    "tags": [
-      "Documentary",
-      "YouTube",
-      "AI storytelling"
-    ],
+    "tags": ["Product commercial", "Wellness", "Commercial"],
     "year": "2026",
     "location": "Remote",
-    "role": "AI Video Editor",
-    "description": "Long-form historical storytelling combining AI-assisted visual reconstruction, narrative editing and audio to bring past events into an engaging digital viewing experience.",
-    "thumbnail": "/media/work-documentary-channel.jpg",
-    "flat": "/media/work-documentary-channel-flat.jpg",
-    "preview": "/media/film-documentary-channel.mp4",
-    "accent": "#b9a37e",
+    "role": "Video production & editing",
+    "description": "A product commercial showcasing targeted massage and physical relaxation.",
+    "thumbnail": "/media/work-orca-product.jpg",
+    "flat": "/media/work-orca-product.jpg",
+    "preview": "/media/film-orca-product.mp4",
+    "accent": "#7a4a2e",
     "featured": true,
-    "overview": "Long-form historical storytelling combining AI-assisted visual reconstruction, narrative editing and audio to bring past events into an engaging digital viewing experience. The client channel identity remains confidential.",
-    "challenge": "Historical material needs careful handling: the visuals must support the story without being mistaken for record. The edit also has to sustain attention across a long-form digital format.",
-    "approach": "The work combines research-led visual reconstruction, narrative editing and audio. Generated scenes are framed as interpretation, and the structure is built for clarity and viewer retention rather than spectacle.",
+    "mediaAspect": "reel",
+    "overview": "A product commercial for Orca Studio, built to show targeted massage and physical relaxation through clear, product-led visuals.",
+    "challenge": "The product needed to feel useful and tangible in a short format. The film had to communicate physical relief quickly while keeping the brand presentation clean and premium.",
+    "approach": "The edit focuses on the product in use, pairing close visual detail with a calm, direct pacing so the benefit is understood without extra explanation.",
     "pillars": [
-      {
-        "title": "Documentary",
-        "body": "Long-form structure built around a clear historical narrative."
-      },
-      {
-        "title": "YouTube",
-        "body": "Pacing, titles and metadata considered for digital viewing."
-      },
-      {
-        "title": "AI storytelling",
-        "body": "Generated visuals used with appropriate caveats and context."
-      }
+      { "title": "Product focus", "body": "The product and its use stay central, making the benefit easy to read." },
+      { "title": "Calm pacing", "body": "The rhythm supports the relaxation message rather than distracting from it." },
+      { "title": "Clear benefit", "body": "Each shot is framed to connect the product to physical relief." }
     ],
     "process": [
-      {
-        "step": "Research & structure",
-        "body": "Verify source material and shape the narrative around a clear opening and sustained interest."
-      },
-      {
-        "step": "Visual development",
-        "body": "Create historically informed scenes with appropriate caveats."
-      },
-      {
-        "step": "Edit & sound",
-        "body": "Assemble narration, B-roll, titles, maps and audio."
-      },
-      {
-        "step": "Review & delivery",
-        "body": "Check factual accuracy, continuity, legibility and channel metadata."
-      }
+      { "step": "Brief", "body": "Defined the product benefit and the feeling the commercial needed to communicate." },
+      { "step": "Edit", "body": "Structured the footage around clear product moments and a calm visual flow." },
+      { "step": "Delivery", "body": "Finished the commercial for clean, web-ready playback." }
     ],
-    "beforeAfter": {
-      "image": "/media/work-documentary-channel.jpg",
-      "flat": "/media/work-documentary-channel-flat.jpg",
-      "note": "The grade supports an archival feel while keeping generated material clearly interpretive."
-    },
+    "beforeAfter": { "image": "/media/work-orca-product.jpg", "flat": "/media/work-orca-product.jpg", "note": "Product commercial still." },
     "gallery": [
-      {
-        "src": "/media/work-documentary-channel-frame-1.jpg",
-        "caption": "Frame 01 — visual reconstruction"
-      },
-      {
-        "src": "/media/work-documentary-channel-frame-2.jpg",
-        "caption": "Frame 02 — documentary sequence"
-      },
-      {
-        "src": "/media/bts.jpg",
-        "caption": "Reference & continuity review"
-      }
+      { "src": "/media/work-orca-product.jpg", "caption": "Product commercial still." }
     ],
-    "credits": [
-      "AI video editing & visual reconstruction — Ropona Bernard",
-      "Client — confidential"
-    ]
+    "credits": ["Video production & editing: Ropona Bernard", "Client: Orca Studio"]
+  },
+  {
+    "slug": "gumpa-product-advertisement",
+    "title": "A fresher alternative to sugary drinks",
+    "client": "Gumpa",
+    "category": "Commercial",
+    "tags": ["Product ad", "Beverage", "Commercial"],
+    "year": "2026",
+    "location": "Remote",
+    "role": "Video production & editing",
+    "description": "A product advertisement promoting Gumpa as an alternative to sugary drinks.",
+    "thumbnail": "/media/work-gumpa.jpg",
+    "flat": "/media/work-gumpa.jpg",
+    "preview": "/media/film-gumpa.mp4",
+    "accent": "#5a8a5c",
+    "featured": false,
+    "mediaAspect": "reel",
+    "overview": "A short product advertisement positioning Gumpa as a refreshing alternative to sugary drinks.",
+    "challenge": "The ad needed to make the product choice feel simple and appealing in a few seconds, without losing clarity.",
+    "approach": "The commercial uses direct, energetic visuals to present Gumpa as the cleaner, more refreshing option.",
+    "pillars": [
+      { "title": "Simple message", "body": "The product choice is communicated quickly and clearly." },
+      { "title": "Fresh energy", "body": "Visual pacing keeps the ad light and easy to watch." },
+      { "title": "Product-first", "body": "The drink remains the hero throughout the spot." }
+    ],
+    "process": [
+      { "step": "Brief", "body": "Set the core message: a refreshing alternative to sugary drinks." },
+      { "step": "Edit", "body": "Built a short, upbeat sequence around the product." },
+      { "step": "Delivery", "body": "Prepared the ad for smooth web playback." }
+    ],
+    "beforeAfter": { "image": "/media/work-gumpa.jpg", "flat": "/media/work-gumpa.jpg", "note": "Product advertisement still." },
+    "gallery": [
+      { "src": "/media/work-gumpa.jpg", "caption": "Product advertisement still." }
+    ],
+    "credits": ["Video production & editing: Ropona Bernard", "Client: Gumpa"]
+  },
+  {
+    "slug": "crea8hive-cinematic-advertisement",
+    "title": "The creative pursuit",
+    "client": "Crea8hive",
+    "category": "Commercial",
+    "tags": ["Cinematic ad", "Brand film", "Storytelling"],
+    "year": "2026",
+    "location": "Remote",
+    "role": "Video production & editing",
+    "description": "A cinematic advertisement portraying a struggling creative's pursuit of opportunity.",
+    "thumbnail": "/media/work-crea8hive.jpg",
+    "flat": "/media/work-crea8hive.jpg",
+    "preview": "/media/film-crea8hive.mp4",
+    "accent": "#6b5a4a",
+    "featured": false,
+    "mediaAspect": "reel",
+    "overview": "A cinematic advertisement for Crea8hive, following a struggling creative's pursuit of opportunity.",
+    "challenge": "The story needed to feel personal and real while still working as a brand advertisement. It had to carry emotion without losing the message.",
+    "approach": "The film leans into cinematic pacing and grounded visuals, letting the creative struggle and ambition drive the narrative toward opportunity.",
+    "pillars": [
+      { "title": "Human story", "body": "The narrative is anchored in a relatable creative struggle." },
+      { "title": "Cinematic tone", "body": "Visual choices give the ad weight and atmosphere." },
+      { "title": "Clear arc", "body": "The edit moves from struggle to pursuit with purpose." }
+    ],
+    "process": [
+      { "step": "Brief", "body": "Defined the story arc and the emotional tone for the brand message." },
+      { "step": "Edit", "body": "Shaped the footage into a cinematic, story-led sequence." },
+      { "step": "Delivery", "body": "Finished the film for web-ready viewing." }
+    ],
+    "beforeAfter": { "image": "/media/work-crea8hive.jpg", "flat": "/media/work-crea8hive.jpg", "note": "Cinematic advertisement still." },
+    "gallery": [
+      { "src": "/media/work-crea8hive.jpg", "caption": "Cinematic advertisement still." }
+    ],
+    "credits": ["Video production & editing: Ropona Bernard", "Client: Crea8hive"]
+  },
+  {
+    "slug": "podcast-manipulation-tactics",
+    "title": "Manipulation tactics in relationships",
+    "client": "Confidential",
+    "category": "Storytelling",
+    "tags": ["Podcast", "Talking head", "Social content"],
+    "year": "2026",
+    "location": "Remote",
+    "role": "Video editing",
+    "description": "A talking-head video exposing manipulation tactics within marriage and relationships.",
+    "thumbnail": "/media/work-podcast.jpg",
+    "flat": "/media/work-podcast.jpg",
+    "preview": "/media/film-podcast.mp4",
+    "accent": "#8a5a5a",
+    "featured": false,
+    "mediaAspect": "reel",
+    "overview": "A talking-head podcast video that breaks down manipulation tactics within marriage and relationships.",
+    "challenge": "Talking-head content needs to hold attention through pacing and clarity. The edit had to keep the message direct and watchable for social viewing.",
+    "approach": "The edit is structured for clarity and retention, using clean pacing to keep the speaker's points focused and easy to follow.",
+    "pillars": [
+      { "title": "Clear pacing", "body": "Cuts and rhythm keep the message moving without losing meaning." },
+      { "title": "Message focus", "body": "The edit supports the speaker's key points and keeps them front and center." },
+      { "title": "Social-ready", "body": "Formatted for direct, mobile-first viewing." }
+    ],
+    "process": [
+      { "step": "Review", "body": "Identified the key moments and message beats in the source recording." },
+      { "step": "Edit", "body": "Tightened pacing and structured the video for clear, engaging delivery." },
+      { "step": "Delivery", "body": "Exported a web-optimized version for smooth playback." }
+    ],
+    "beforeAfter": { "image": "/media/work-podcast.jpg", "flat": "/media/work-podcast.jpg", "note": "Talking-head video still." },
+    "gallery": [
+      { "src": "/media/work-podcast.jpg", "caption": "Talking-head video still." }
+    ],
+    "credits": ["Video editing: Ropona Bernard", "Client: Anonymised"]
   }
 ]

@@ -10,14 +10,17 @@ type FilmPlayerProps = {
   title: string;
   caption?: string;
   note?: string;
+  aspect?: "square" | "portrait" | "reel";
 };
 
-export function FilmPlayer({ src, poster, title, caption, note }: FilmPlayerProps) {
+export function FilmPlayer({ src, poster, title, caption, note, aspect = "square" }: FilmPlayerProps) {
   const [playing, setPlaying] = useState(false);
+  const aspectClass =
+    aspect === "reel" ? "aspect-ig-reel max-w-[24rem] md:max-w-[26rem]" : aspect === "portrait" ? "aspect-ig-post max-w-2xl" : "aspect-ig-square max-w-2xl";
 
   return (
     <figure>
-      <div className="media-frame relative mx-auto aspect-ig-square w-full max-w-2xl">
+      <div className={`media-frame relative mx-auto w-full ${aspectClass}`}>
         {!playing ? (
           <>
             <Image

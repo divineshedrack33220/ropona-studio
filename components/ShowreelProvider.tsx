@@ -19,6 +19,7 @@ export type Film = {
   title: string;
   subtitle?: string;
   note?: string;
+  aspect?: "square" | "portrait" | "reel" | "video";
 };
 
 type FilmContextValue = {
@@ -176,11 +177,13 @@ export function ShowreelProvider({ children }: { children: ReactNode }) {
           </div>
 
           <div className="flex flex-1 items-center justify-center overflow-hidden p-3 md:p-8">
-            <div className="relative w-full max-w-5xl overflow-hidden rounded-panel border border-champagne/20 bg-burgundy">
+            <div className={`relative w-full overflow-hidden rounded-panel border border-champagne/20 bg-espresso ${
+              film?.aspect === "reel" ? "max-w-[min(26rem,calc(100vw-1.5rem))]" : "max-w-5xl"
+            }`}>
               <video
                 ref={videoRef}
                 key={film?.src ?? "empty"}
-                className="aspect-video w-full"
+                className={film?.aspect === "reel" ? "aspect-ig-reel max-h-[78vh] w-full bg-espresso object-contain" : "aspect-video w-full bg-espresso"}
                 src={film?.src}
                 poster={film?.poster}
                 controls

@@ -52,7 +52,7 @@ export default async function ProjectPage({ params }: PageProps) {
     project.client === "Confidential" ? "Anonymised sample" : project.client;
 
   const meta = [
-    { label: "Client", value: project.client },
+    { label: "Client", value: clientLabel },
     { label: "Year", value: project.year },
     { label: "Role", value: project.role },
     { label: "Category", value: project.category },
@@ -155,7 +155,11 @@ export default async function ProjectPage({ params }: PageProps) {
         <div className="shell">
           <Reveal>
             <figure>
-              <div className="media-frame relative mx-auto aspect-ig-square w-full max-w-3xl">
+              <div className={`media-frame relative mx-auto w-full ${
+                project.mediaAspect === "reel"
+                  ? "aspect-ig-reel max-w-[24rem] md:max-w-[28rem]"
+                  : "aspect-ig-square max-w-3xl"
+              }`}>
                 <Image
                   src={project.thumbnail}
                   alt={`${project.title} — ${project.category.toLowerCase()} still by Ropona Bernard.`}
@@ -168,7 +172,9 @@ export default async function ProjectPage({ params }: PageProps) {
                   {clientLabel} / {project.year}
                 </span>
               </div>
-              <figcaption className="mt-3 flex flex-wrap items-center justify-between gap-3 font-sans text-[0.52rem] font-semibold uppercase tracking-[0.12em] text-espresso">
+              <figcaption className={`mt-3 flex flex-wrap items-center justify-between gap-3 font-sans text-[0.52rem] font-semibold uppercase tracking-[0.12em] text-espresso ${
+                project.mediaAspect === "reel" ? "mx-auto max-w-[28rem]" : ""
+              }`}>
                 <span>{project.role}</span>
                 <span>{project.location}</span>
               </figcaption>
@@ -235,6 +241,7 @@ export default async function ProjectPage({ params }: PageProps) {
                   src={project.preview}
                   poster={project.thumbnail}
                   title={project.title}
+                  aspect={project.mediaAspect === "reel" ? "reel" : "square"}
                   caption={`${project.title} / ${clientLabel} / ${project.year} / Production & edit by Ropona Bernard`}
                   note="Approved work sample"
                 />
@@ -285,7 +292,7 @@ export default async function ProjectPage({ params }: PageProps) {
           </div>
         </section>
 
-        {project.beforeAfter && (
+        {project.beforeAfter && project.beforeAfter.image !== project.beforeAfter.flat && (
           <section className="border-t border-burgundy/15 py-12 md:py-16">
             <div className="shell">
               <div className="flex flex-wrap items-end justify-between gap-6">

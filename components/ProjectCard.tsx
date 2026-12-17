@@ -49,6 +49,7 @@ export function ProjectCard({
       title: project.title,
       subtitle: project.role,
       note: `${project.year} · ${project.category} · Production & edit by Ropona Bernard`,
+      aspect: project.mediaAspect === "reel" ? "reel" : "video",
     });
   };
 
@@ -68,7 +69,9 @@ export function ProjectCard({
         className={`media-frame ${
           featured
             ? "mx-auto aspect-ig-post w-full max-w-[30rem] lg:max-w-none"
-            : "aspect-ig-square"
+            : project.mediaAspect === "reel"
+              ? "aspect-ig-post"
+              : "aspect-ig-square"
         }`}
       >
         <Image
@@ -90,7 +93,9 @@ export function ProjectCard({
         {hovered && project.preview && (
           <video
             ref={videoRef}
-            className="project-media absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700 [&.ready]:opacity-100"
+            className={`project-media absolute inset-0 h-full w-full opacity-0 transition-opacity duration-700 [&.ready]:opacity-100 ${
+              project.mediaAspect === "reel" ? "bg-espresso object-contain" : "object-cover"
+            }`}
             src={project.preview}
             muted
             loop
